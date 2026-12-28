@@ -12,6 +12,20 @@ flowchart LR
     F --> G[Power BI]
 ```
 
+## Relatório
+
+![Relatório de vendas no Power BI com total de vendas, pedidos, ticket médio, vendas por mês, categorias e clientes](imagens/relatorio.png)
+
+Medidas do modelo semântico:
+
+```dax
+Total Vendas = SUM(factsales[LineTotal])
+Qtd Pedidos = DISTINCTCOUNT(factsales[SalesOrderID])
+Ticket Medio = DIVIDE([Total Vendas], [Qtd Pedidos])
+```
+
+A variação mensal não tem significado de negócio, porque as datas são simuladas.
+
 ## Execução
 
 Execução completa em cerca de 8 minutos e meio, em uma capacidade F2:
