@@ -12,6 +12,12 @@ flowchart LR
     F --> G[Power BI]
 ```
 
+## Execução
+
+Execução completa em cerca de 8 minutos e meio, em uma capacidade F2:
+
+![Pipeline executado com êxito: ForEach e os três notebooks em sequência](imagens/pipeline.png)
+
 ## Camadas
 
 | Camada | O que acontece |
