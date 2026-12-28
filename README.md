@@ -27,6 +27,10 @@ Execução completa em cerca de 8 minutos e meio, em uma capacidade F2:
 | Silver | Ficam as 6 tabelas do assunto vendas, só com as colunas usadas na análise |
 | Gold | `factSales` (uma linha por item de pedido), `dimCustomer`, `dimProduct` e `dimDate` |
 
+Modelo estrela no modelo semântico, com a fato no lado "muitos" dos três relacionamentos:
+
+![Modelo estrela: factsales ligada a dimcustomer, dimproduct e dimdate](imagens/modelo.png)
+
 ## Qualidade de dados
 
 Os notebooks terminam com uma conferência que imprime `OK` ou `ERRO`:
